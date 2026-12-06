@@ -38,7 +38,7 @@ class CategoryFixtureLoader extends AbstractFixture
         $manager->flush();
     }
 
-    public function getOrder()
+    public function getOrder(): int
     {
         return 1;
     }

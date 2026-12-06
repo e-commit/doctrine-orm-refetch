@@ -54,7 +54,7 @@ class BookFixtureLoader extends AbstractFixture
         $manager->flush();
     }
 
-    public function getOrder()
+    public function getOrder(): int
     {
         return 3;
     }

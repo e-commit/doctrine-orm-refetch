@@ -47,7 +47,7 @@ class SaleFixtureLoader extends AbstractFixture
         $manager->flush();
     }
 
-    public function getOrder()
+    public function getOrder(): int
     {
         return 4;
     }
