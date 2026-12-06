@@ -20,7 +20,7 @@ return (new PhpCsFixer\Config())
         '@Symfony:risky' => true,
         '@DoctrineAnnotation' => true,
         '@PHP8x1Migration' => true,
-        '@PHP8x0Migration:risky' => true,
+        '@PHP8x1Migration:risky' => true,
         '@PHPUnit10x0Migration:risky' => true,
         'array_syntax' => ['syntax' => 'short'],
         'fopen_flags' => true,
