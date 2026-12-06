@@ -21,6 +21,7 @@ jobs:
                     -   php-version: '8.3'
                     -   php-version: '8.4'
                     -   php-version: '8.5'
+                    -   php-version: '8.6'
 
                     #CS
                     -   php-version: '8.5'
@@ -28,7 +29,7 @@ jobs:
                         coding-standards: true
 
                     # Dependencies
-                    -   php-version: '8.5'
+                    -   php-version: '8.6'
                         description: 'with Analyze dependencies'
                         analyze-dependencies: true
 
