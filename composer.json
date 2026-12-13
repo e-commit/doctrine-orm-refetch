@@ -29,7 +29,7 @@
         "doctrine/data-fixtures": "^2.0",
         "fakerphp/faker": "^1.10",
         "friendsofphp/php-cs-fixer": "^3.88",
-        "phpstan/extension-installer": "^1.4",
+        "phpstan/extension-installer": "^1.4.3",
         "phpstan/phpstan": "^2.2",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpunit/phpunit": "^10.0",
