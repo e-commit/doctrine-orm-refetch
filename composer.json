@@ -1,5 +1,5 @@
 {
-    "name": "ecommit/doctrine-orm-refetch",
+    "name": "e-commit/doctrine-orm-refetch",
     "description": "Refetch ORM Doctrine objects. Or detach all entities attached since a snapshot",
     "keywords": ["doctrine", "refetch", "snapshot"],
     "type": "library",
@@ -20,6 +20,9 @@
         "php": "^8.1",
         "doctrine/collections": "^1.6.5|^2.0|^3.0",
         "doctrine/orm": "^2.14|^3.0"
+    },
+    "replace": {
+        "ecommit/doctrine-orm-refetch": "self.version"
     },
     "require-dev": {
         "doctrine/cache": "^1.11|^2.0",

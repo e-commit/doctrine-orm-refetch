@@ -11,8 +11,11 @@ This library allows to
 To install doctrine-orm-refetch with Composer just run :
 
 ```bash
-$ composer require ecommit/doctrine-orm-refetch
+$ composer require e-commit/doctrine-orm-refetch
 ```
+
+> **_NOTE:_** Before version 1.3.0, this package was named `ecommit/doctrine-orm-refetch` (same code and PHP namespace):
+> replace it with `e-commit/doctrine-orm-refetch` in your `composer.json`.
 
 ## Usage ##
 
